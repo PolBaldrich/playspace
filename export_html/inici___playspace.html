@@ -8,6 +8,10 @@
     * { box-sizing: border-box; margin: 0; font-family: system-ui, -apple-system, sans-serif; }
     body { background: #f0f2f5; }
   </style>
+  <style id="ps-links-style">
+  [data-linked="1"] { cursor: pointer !important; z-index: 20 !important; transition: opacity 0.15s ease; }
+  [data-linked="1"]:hover { opacity: 0.82; }
+</style>
 </head>
 <body>
     <div data-name="Inici — PlaySpace" style="width: 390px; min-height: 844px; margin: 0 auto; position: relative; overflow-x: hidden; background-color: rgba(244, 245, 240, 1.0); border: 1.0px solid rgba(220, 225, 218, 1.0); border-radius: 32px; display: flex; flex-direction: column; justify-content: flex-start; align-items: flex-start">
@@ -168,5 +172,33 @@
         </div>
       </div>
     </div>
+<script id="ps-links-data" type="application/json">[{"name": "Profile", "occ": 0, "type": "NODE", "target": "perfil___playspace.html"}, {"name": "Search", "occ": 0, "type": "NODE", "target": "resultats___playspace.html"}, {"name": "Filter chip", "occ": 2, "type": "NODE", "target": "partits_oberts___playspace.html"}, {"name": "Filter chip", "occ": 3, "type": "NODE", "target": "mapa_general___playspace.html"}, {"name": "Featured venue", "occ": 0, "type": "NODE", "target": "detall_de_pista_1___playspace.html"}, {"name": "Rating", "occ": 0, "type": "NODE", "target": "ressenyes___playspace.html"}, {"name": "Challenge banner", "occ": 0, "type": "NODE", "target": "premis___playspace.html"}, {"name": "Navigation item", "occ": 1, "type": "NODE", "target": "reserves___playspace.html"}, {"name": "Navigation item", "occ": 2, "type": "NODE", "target": "favorits___playspace.html"}, {"name": "Navigation item", "occ": 3, "type": "NODE", "target": "perfil___playspace.html"}]</script>
+<script id="ps-links-runner">
+(function() {
+  const dataEl = document.getElementById('ps-links-data');
+  if (!dataEl) return;
+  const rules = JSON.parse(dataEl.textContent || '[]');
+  const byName = {};
+
+  document.querySelectorAll('[data-name]').forEach(el => {
+    const name = el.getAttribute('data-name');
+    if (!byName[name]) byName[name] = [];
+    byName[name].push(el);
+  });
+
+  rules.forEach(rule => {
+    const list = byName[rule.name];
+    if (!list || !list[rule.occ]) return;
+    const el = list[rule.occ];
+    el.setAttribute('data-linked', '1');
+    el.addEventListener('click', function(e) {
+      e.stopPropagation();
+      if (rule.type === 'BACK') history.back();
+      else if (rule.type === 'URL') window.open(rule.target, '_blank');
+      else if (rule.target) window.location.href = rule.target;
+    });
+  });
+})();
+</script>
 </body>
 </html>
