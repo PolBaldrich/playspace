@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Afegir reserva manualment · Gestió PlaySpace</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: #f0f2f5; }
+  </style>
+</head>
+<body>
+    <div data-name="Afegir reserva manualment · Gestió PlaySpace" style="width: 1440px; min-height: 1050px; margin: 0 auto; position: relative; overflow-x: hidden; background-color: rgba(238, 244, 251, 1.0); display: flex; flex-direction: row">
+      <div data-name="Menú lateral" style="background-color: rgba(25, 66, 113, 1.0); display: flex; flex-direction: column; gap: 28px; padding: 26px 20px 26px 20px">
+        <div data-name="Identitat PlaySpace" style="display: flex; flex-direction: column; gap: 2px">
+          <p data-name="PlaySpace" style="color: rgba(255, 255, 255, 1.0); font-size: 29px; font-weight: 800">PlaySpace</p>
+          <p data-name="ESPAI DE GESTIÓ" style="color: rgba(184, 216, 245, 1.0); font-size: 10px; font-weight: 700">ESPAI DE GESTIÓ</p>
+        </div>
+        <div data-name="Navegació principal" style="display: flex; flex-direction: column; gap: 7px">
+          <div data-name="Visió general" style="display: flex; flex-direction: row; gap: 11px; padding: 12px 12px 12px 12px; border-radius: 12px">
+            <div data-name="home">
+              <div data-name="Vector">
+              </div>
+            </div>
+            <p data-name="Visió general" style="color: rgba(240, 246, 252, 1.0); font-size: 14px; font-weight: 500">Visió general</p>
+          </div>
+          <div data-name="Reserves" style="background-color: rgba(158, 199, 241, 1.0); display: flex; flex-direction: row; gap: 11px; padding: 12px 12px 12px 12px; border-radius: 12px">
+            <div data-name="calendar">
+              <div data-name="Vector">
+              </div>
+            </div>
+            <p data-name="Reserves" style="color: rgba(20, 55, 94, 1.0); font-size: 14px; font-weight: 700">Reserves</p>
+          </div>
+          <div data-name="Pistes" style="display: flex; flex-direction: row; gap: 11px; padding: 12px 12px 12px 12px; border-radius: 12px">
+            <div data-name="court">
+              <div data-name="Vector">
+              </div>
+            </div>
+            <p data-name="Pistes" style="color: rgba(240, 246, 252, 1.0); font-size: 14px; font-weight: 500">Pistes</p>
+          </div>
+          <div data-name="Horaris i preus" style="display: flex; flex-direction: row; gap: 11px; padding: 12px 12px 12px 12px; border-radius: 12px">
+            <div data-name="clock">
+              <div data-name="Vector">
+              </div>
+            </div>
+            <p data-name="Horaris i preus" style="color: rgba(240, 246, 252, 1.0); font-size: 14px; font-weight: 500">Horaris i preus</p>
+          </div>
+          <div data-name="Estadístiques" style="display: flex; flex-direction: row; gap: 11px; padding: 12px 12px 12px 12px; border-radius: 12px">
+            <div data-name="chart">
+              <div data-name="Vector">
+              </div>
+            </div>
+            <p data-name="Estadístiques" style="color: rgba(240, 246, 252, 1.0); font-size: 14px; font-weight: 500">Estadístiques</p>
+          </div>
+          <div data-name="Valoracions" style="display: flex; flex-direction: row; gap: 11px; padding: 12px 12px 12px 12px; border-radius: 12px">
+            <div data-name="star">
+              <div data-name="Vector">
+              </div>
+            </div>
+            <p data-name="Valoracions" style="color: rgba(240, 246, 252, 1.0); font-size: 14px; font-weight: 500">Valoracions</p>
+          </div>
+        </div>
+        <div data-name="Instal·lació activa" style="display: flex; flex-direction: column; gap: 11px">
+          <div data-name="Districte 21" style="background-color: rgba(40, 82, 127, 1.0); display: flex; flex-direction: row; gap: 10px; padding: 11px 11px 11px 11px; border-radius: 14px">
+            <div data-name="building">
+              <div data-name="Vector">
+              </div>
+            </div>
+            <div data-name="Centre actual" style="display: flex; flex-direction: column; gap: 2px">
+              <p data-name="Districte 21" style="color: rgba(255, 255, 255, 1.0); font-size: 13px; font-weight: 700">Districte 21</p>
+              <p data-name="Instal·lació d’exemple" style="color: rgba(208, 227, 247, 1.0); font-size: 10px; font-weight: 400">Instal·lació d’exemple</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-name="Àrea del panell" style="display: flex; flex-direction: column">
+        <div data-name="Barra superior" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: row; gap: 16px; padding: 14px 28px 14px 28px">
+          <div data-name="Ruta actual" style="display: flex; flex-direction: row; gap: 7px">
+            <p data-name="Espai de gestió" style="color: rgba(81, 102, 124, 1.0); font-size: 13px; font-weight: 500">Espai de gestió</p>
+            <div data-name="chev">
+              <div data-name="Vector">
+              </div>
+            </div>
+            <p data-name="Reserves" style="color: rgba(20, 55, 94, 1.0); font-size: 13px; font-weight: 700">Reserves</p>
+          </div>
+          <div data-name="Centre i data" style="display: flex; flex-direction: row; gap: 12px">
+            <p data-name="Districte 21" style="color: rgba(20, 55, 94, 1.0); font-size: 13px; font-weight: 600">Districte 21</p>
+            <div data-name="Dades d’exemple" style="background-color: rgba(231, 241, 254, 1.0); display: flex; flex-direction: row; padding: 5px 10px 5px 10px; border-radius: 999px">
+              <p data-name="Dades d’exemple" style="color: rgba(20, 55, 94, 1.0); font-size: 12px; font-weight: 600">Dades d’exemple</p>
+            </div>
+          </div>
+        </div>
+        <div data-name="Contingut de Afegir reserva manualment" style="display: flex; flex-direction: column; gap: 18px; padding: 24px 28px 24px 28px">
+          <div data-name="Capçalera de pàgina" style="display: flex; flex-direction: row; gap: 20px">
+            <div data-name="Títol i context" style="display: flex; flex-direction: column; gap: 4px">
+              <p data-name="Afegir reserva manualment" style="color: rgba(20, 55, 94, 1.0); font-size: 32px; font-weight: 800">Afegir reserva manualment</p>
+              <p data-name="Afegeix al calendari una reserva rebuda fora de PlaySpace." style="color: rgba(81, 102, 124, 1.0); font-size: 14px; font-weight: 400">Afegeix al calendari una reserva rebuda fora de PlaySpace.</p>
+            </div>
+            <div data-name="Tornar a reserves" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: row; gap: 7px; padding: 9px 14px 9px 14px; border-radius: 999px">
+              <div data-name="back">
+                <div data-name="Vector">
+                </div>
+              </div>
+              <p data-name="Tornar a reserves" style="color: rgba(20, 55, 94, 1.0); font-size: 13px; font-weight: 600">Tornar a reserves</p>
+            </div>
+          </div>
+          <div data-name="Regions de Afegir reserva manualment" style="display: flex; flex-direction: column; gap: 17px">
+            <div data-name="Formulari manual i resum" style="display: flex; flex-direction: row; gap: 14px">
+              <div data-name="Dades de la reserva" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 16px; padding: 18px 18px 18px 18px; border-radius: 18px">
+                <div data-name="Dades de la reserva" style="display: flex; flex-direction: column; gap: 3px">
+                  <p data-name="Dades de la reserva" style="color: rgba(20, 55, 94, 1.0); font-size: 18px; font-weight: 700">Dades de la reserva</p>
+                  <p data-name="Indica qui reserva, en quina pista i per a quina franja." style="color: rgba(81, 102, 124, 1.0); font-size: 13px; font-weight: 400">Indica qui reserva, en quina pista i per a quina franja.</p>
+                </div>
+                <div data-name="Usuari o persona de contacte" style="display: flex; flex-direction: column; gap: 5px">
+                  <p data-name="Usuari o persona de contacte" style="color: rgba(20, 55, 94, 1.0); font-size: 12px; font-weight: 600">Usuari o persona de contacte</p>
+                  <div data-name="Camp · Usuari o persona de contacte" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: row; gap: 8px; padding: 0px 11px 0px 11px; border-radius: 10px">
+                    <p data-name="Ex. Júlia Serra" style="color: rgba(81, 102, 124, 1.0); font-size: 13px; font-weight: 400">Ex. Júlia Serra</p>
+                  </div>
+                </div>
+                <div data-name="Pista" style="display: flex; flex-direction: column; gap: 5px">
+                  <p data-name="Pista" style="color: rgba(20, 55, 94, 1.0); font-size: 12px; font-weight: 600">Pista</p>
+                  <div data-name="Camp · Pista" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: row; gap: 8px; padding: 0px 11px 0px 11px; border-radius: 10px">
+                    <p data-name="Pista Central" style="color: rgba(81, 102, 124, 1.0); font-size: 13px; font-weight: 400">Pista Central</p>
+                    <div data-name="down">
+                      <div data-name="Vector">
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div data-name="Data i durada" style="display: flex; flex-direction: row; gap: 14px">
+                  <div data-name="Data" style="display: flex; flex-direction: column; gap: 5px">
+                    <p data-name="Data" style="color: rgba(20, 55, 94, 1.0); font-size: 12px; font-weight: 600">Data</p>
+                    <div data-name="Camp · Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: row; gap: 8px; padding: 0px 11px 0px 11px; border-radius: 10px">
+                      <p data-name="07/12/2026" style="color: rgba(81, 102, 124, 1.0); font-size: 13px; font-weight: 400">07/12/2026</p>
+                      <div data-name="calendar">
+                        <div data-name="Vector">
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div data-name="Hora d’inici" style="display: flex; flex-direction: column; gap: 5px">
+                    <p data-name="Hora d’inici" style="color: rgba(20, 55, 94, 1.0); font-size: 12px; font-weight: 600">Hora d’inici</p>
+                    <div data-name="Camp · Hora d’inici" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: row; gap: 8px; padding: 0px 11px 0px 11px; border-radius: 10px">
+                      <p data-name="17:00" style="color: rgba(81, 102, 124, 1.0); font-size: 13px; font-weight: 400">17:00</p>
+                      <div data-name="clock">
+                        <div data-name="Vector">
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div data-name="Durada" style="display: flex; flex-direction: column; gap: 5px">
+                    <p data-name="Durada" style="color: rgba(20, 55, 94, 1.0); font-size: 12px; font-weight: 600">Durada</p>
+                    <div data-name="Camp · Durada" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: row; gap: 8px; padding: 0px 11px 0px 11px; border-radius: 10px">
+                      <p data-name="60 min" style="color: rgba(81, 102, 124, 1.0); font-size: 13px; font-weight: 400">60 min</p>
+                      <div data-name="down">
+                        <div data-name="Vector">
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div data-name="Estat de la reserva" style="display: flex; flex-direction: column; gap: 5px">
+                  <p data-name="Estat de la reserva" style="color: rgba(20, 55, 94, 1.0); font-size: 12px; font-weight: 600">Estat de la reserva</p>
+                  <div data-name="Camp · Estat de la reserva" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: row; gap: 8px; padding: 0px 11px 0px 11px; border-radius: 10px">
+                    <p data-name="Confirmada" style="color: rgba(81, 102, 124, 1.0); font-size: 13px; font-weight: 400">Confirmada</p>
+                    <div data-name="down">
+                      <div data-name="Vector">
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div data-name="Notes internes (opcional)" style="display: flex; flex-direction: column; gap: 5px">
+                  <p data-name="Notes internes (opcional)" style="color: rgba(20, 55, 94, 1.0); font-size: 12px; font-weight: 600">Notes internes (opcional)</p>
+                  <div data-name="Camp · Notes internes (opcional)" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: row; gap: 8px; padding: 0px 11px 0px 11px; border-radius: 10px">
+                    <p data-name="Afegeix informació rellevant per al centre" style="color: rgba(81, 102, 124, 1.0); font-size: 13px; font-weight: 400">Afegeix informació rellevant per al centre</p>
+                  </div>
+                </div>
+                <div data-name="Separador" style="background-color: rgba(220, 230, 240, 1.0); display: flex; flex-direction: row">
+                </div>
+                <div data-name="Accions del formulari" style="display: flex; flex-direction: row; gap: 14px">
+                  <div data-name="Cancel·lar" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: row; gap: 7px; padding: 9px 14px 9px 14px; border-radius: 999px">
+                    <p data-name="Cancel·lar" style="color: rgba(20, 55, 94, 1.0); font-size: 13px; font-weight: 600">Cancel·lar</p>
+                  </div>
+                  <div data-name="Crear reserva" style="background-color: rgba(158, 199, 241, 1.0); display: flex; flex-direction: row; gap: 7px; padding: 9px 14px 9px 14px; border-radius: 999px">
+                    <div data-name="check">
+                      <div data-name="Vector">
+                      </div>
+                    </div>
+                    <p data-name="Crear reserva" style="color: rgba(20, 55, 94, 1.0); font-size: 13px; font-weight: 600">Crear reserva</p>
+                  </div>
+                </div>
+              </div>
+              <div data-name="Resum de la reserva" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 14px; padding: 18px 18px 18px 18px; border-radius: 18px">
+                <div data-name="Resum de la reserva" style="display: flex; flex-direction: column; gap: 3px">
+                  <p data-name="Resum de la reserva" style="color: rgba(20, 55, 94, 1.0); font-size: 18px; font-weight: 700">Resum de la reserva</p>
+                  <p data-name="Vista prèvia abans de desar" style="color: rgba(81, 102, 124, 1.0); font-size: 13px; font-weight: 400">Vista prèvia abans de desar</p>
+                </div>
+                <div data-name="Pista" style="display: flex; flex-direction: row; gap: 14px">
+                  <p data-name="Pista" style="color: rgba(81, 102, 124, 1.0); font-size: 13px; font-weight: 500">Pista</p>
+                  <p data-name="Pista Central" style="color: rgba(20, 55, 94, 1.0); font-size: 13px; font-weight: 700">Pista Central</p>
+                </div>
+                <div data-name="Separador" style="background-color: rgba(220, 230, 240, 1.0); display: flex; flex-direction: row">
+                </div>
+                <div data-name="Data" style="display: flex; flex-direction: row; gap: 14px">
+                  <p data-name="Data" style="color: rgba(81, 102, 124, 1.0); font-size: 13px; font-weight: 500">Data</p>
+                  <p data-name="Dilluns, 7 de desembre" style="color: rgba(20, 55, 94, 1.0); font-size: 13px; font-weight: 700">Dilluns, 7 de desembre</p>
+                </div>
+                <div data-name="Separador" style="background-color: rgba(220, 230, 240, 1.0); display: flex; flex-direction: row">
+                </div>
+                <div data-name="Horari" style="display: flex; flex-direction: row; gap: 14px">
+                  <p data-name="Horari" style="color: rgba(81, 102, 124, 1.0); font-size: 13px; font-weight: 500">Horari</p>
+                  <p data-name="17:00–18:00 (60 min)" style="color: rgba(20, 55, 94, 1.0); font-size: 13px; font-weight: 700">17:00–18:00 (60 min)</p>
+                </div>
+                <div data-name="Separador" style="background-color: rgba(220, 230, 240, 1.0); display: flex; flex-direction: row">
+                </div>
+                <div data-name="Tarifa base" style="display: flex; flex-direction: row; gap: 14px">
+                  <p data-name="Tarifa base" style="color: rgba(81, 102, 124, 1.0); font-size: 13px; font-weight: 500">Tarifa base</p>
+                  <p data-name="28,00 € / h" style="color: rgba(20, 55, 94, 1.0); font-size: 13px; font-weight: 700">28,00 € / h</p>
+                </div>
+                <div data-name="Separador" style="background-color: rgba(220, 230, 240, 1.0); display: flex; flex-direction: row">
+                </div>
+                <div data-name="Import estimat" style="display: flex; flex-direction: row; gap: 14px">
+                  <p data-name="Import estimat" style="color: rgba(20, 55, 94, 1.0); font-size: 14px; font-weight: 700">Import estimat</p>
+                  <p data-name="28,00 €" style="color: rgba(20, 55, 94, 1.0); font-size: 25px; font-weight: 800">28,00 €</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+</body>
+</html>

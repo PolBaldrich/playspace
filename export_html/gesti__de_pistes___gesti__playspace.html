@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestió de pistes · Gestió PlaySpace</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: #f0f2f5; }
+  </style>
+</head>
+<body>
+    <div data-name="Gestió de pistes · Gestió PlaySpace" style="width: 1440px; min-height: 1050px; margin: 0 auto; position: relative; overflow-x: hidden; background-color: rgba(238, 244, 251, 1.0); display: flex; flex-direction: row">
+      <div data-name="Menú lateral" style="background-color: rgba(25, 66, 113, 1.0); display: flex; flex-direction: column; gap: 28px; padding: 26px 20px 26px 20px">
+        <div data-name="Identitat PlaySpace" style="display: flex; flex-direction: column; gap: 2px">
+          <p data-name="PlaySpace" style="color: rgba(255, 255, 255, 1.0); font-size: 29px; font-weight: 800">PlaySpace</p>
+          <p data-name="ESPAI DE GESTIÓ" style="color: rgba(184, 216, 245, 1.0); font-size: 10px; font-weight: 700">ESPAI DE GESTIÓ</p>
+        </div>
+        <div data-name="Navegació principal" style="display: flex; flex-direction: column; gap: 7px">
+          <div data-name="Visió general" style="display: flex; flex-direction: row; gap: 11px; padding: 12px 12px 12px 12px; border-radius: 12px">
+            <div data-name="home">
+              <div data-name="Vector">
+              </div>
+            </div>
+            <p data-name="Visió general" style="color: rgba(240, 246, 252, 1.0); font-size: 14px; font-weight: 500">Visió general</p>
+          </div>
+          <div data-name="Reserves" style="display: flex; flex-direction: row; gap: 11px; padding: 12px 12px 12px 12px; border-radius: 12px">
+            <div data-name="calendar">
+              <div data-name="Vector">
+              </div>
+            </div>
+            <p data-name="Reserves" style="color: rgba(240, 246, 252, 1.0); font-size: 14px; font-weight: 500">Reserves</p>
+          </div>
+          <div data-name="Pistes" style="background-color: rgba(158, 199, 241, 1.0); display: flex; flex-direction: row; gap: 11px; padding: 12px 12px 12px 12px; border-radius: 12px">
+            <div data-name="court">
+              <div data-name="Vector">
+              </div>
+            </div>
+            <p data-name="Pistes" style="color: rgba(20, 55, 94, 1.0); font-size: 14px; font-weight: 700">Pistes</p>
+          </div>
+          <div data-name="Horaris i preus" style="display: flex; flex-direction: row; gap: 11px; padding: 12px 12px 12px 12px; border-radius: 12px">
+            <div data-name="clock">
+              <div data-name="Vector">
+              </div>
+            </div>
+            <p data-name="Horaris i preus" style="color: rgba(240, 246, 252, 1.0); font-size: 14px; font-weight: 500">Horaris i preus</p>
+          </div>
+          <div data-name="Estadístiques" style="display: flex; flex-direction: row; gap: 11px; padding: 12px 12px 12px 12px; border-radius: 12px">
+            <div data-name="chart">
+              <div data-name="Vector">
+              </div>
+            </div>
+            <p data-name="Estadístiques" style="color: rgba(240, 246, 252, 1.0); font-size: 14px; font-weight: 500">Estadístiques</p>
+          </div>
+          <div data-name="Valoracions" style="display: flex; flex-direction: row; gap: 11px; padding: 12px 12px 12px 12px; border-radius: 12px">
+            <div data-name="star">
+              <div data-name="Vector">
+              </div>
+            </div>
+            <p data-name="Valoracions" style="color: rgba(240, 246, 252, 1.0); font-size: 14px; font-weight: 500">Valoracions</p>
+          </div>
+        </div>
+        <div data-name="Instal·lació activa" style="display: flex; flex-direction: column; gap: 11px">
+          <div data-name="Districte 21" style="background-color: rgba(40, 82, 127, 1.0); display: flex; flex-direction: row; gap: 10px; padding: 11px 11px 11px 11px; border-radius: 14px">
+            <div data-name="building">
+              <div data-name="Vector">
+              </div>
+            </div>
+            <div data-name="Centre actual" style="display: flex; flex-direction: column; gap: 2px">
+              <p data-name="Districte 21" style="color: rgba(255, 255, 255, 1.0); font-size: 13px; font-weight: 700">Districte 21</p>
+              <p data-name="Instal·lació d’exemple" style="color: rgba(208, 227, 247, 1.0); font-size: 10px; font-weight: 400">Instal·lació d’exemple</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-name="Àrea del panell" style="display: flex; flex-direction: column">
+        <div data-name="Barra superior" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: row; gap: 16px; padding: 14px 28px 14px 28px">
+          <div data-name="Ruta actual" style="display: flex; flex-direction: row; gap: 7px">
+            <p data-name="Espai de gestió" style="color: rgba(81, 102, 124, 1.0); font-size: 13px; font-weight: 500">Espai de gestió</p>
+            <div data-name="chev">
+              <div data-name="Vector">
+              </div>
+            </div>
+            <p data-name="Pistes" style="color: rgba(20, 55, 94, 1.0); font-size: 13px; font-weight: 700">Pistes</p>
+          </div>
+          <div data-name="Centre i data" style="display: flex; flex-direction: row; gap: 12px">
+            <p data-name="Districte 21" style="color: rgba(20, 55, 94, 1.0); font-size: 13px; font-weight: 600">Districte 21</p>
+            <div data-name="Dades d’exemple" style="background-color: rgba(231, 241, 254, 1.0); display: flex; flex-direction: row; padding: 5px 10px 5px 10px; border-radius: 999px">
+              <p data-name="Dades d’exemple" style="color: rgba(20, 55, 94, 1.0); font-size: 12px; font-weight: 600">Dades d’exemple</p>
+            </div>
+          </div>
+        </div>
+        <div data-name="Contingut de Gestió de pistes" style="display: flex; flex-direction: column; gap: 18px; padding: 24px 28px 24px 28px">
+          <div data-name="Capçalera de pàgina" style="display: flex; flex-direction: row; gap: 20px">
+            <div data-name="Títol i context" style="display: flex; flex-direction: column; gap: 4px">
+              <p data-name="Gestió de pistes" style="color: rgba(20, 55, 94, 1.0); font-size: 32px; font-weight: 800">Gestió de pistes</p>
+              <p data-name="Configura les pistes i consulta’n la disponibilitat en temps real." style="color: rgba(81, 102, 124, 1.0); font-size: 14px; font-weight: 400">Configura les pistes i consulta’n la disponibilitat en temps real.</p>
+            </div>
+            <div data-name="Afegir pista" style="background-color: rgba(158, 199, 241, 1.0); display: flex; flex-direction: row; gap: 7px; padding: 9px 14px 9px 14px; border-radius: 999px">
+              <div data-name="plus">
+                <div data-name="Vector">
+                </div>
+              </div>
+              <p data-name="Afegir pista" style="color: rgba(20, 55, 94, 1.0); font-size: 13px; font-weight: 600">Afegir pista</p>
+            </div>
+          </div>
+          <div data-name="Regions de Gestió de pistes" style="display: flex; flex-direction: column; gap: 17px">
+            <div data-name="Estats de les pistes" style="display: flex; flex-direction: row; gap: 12px">
+              <div data-name="Disponibles" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 8px; padding: 18px 18px 18px 18px; border-radius: 18px">
+                <div data-name="Disponibles" style="background-color: rgba(229, 244, 236, 1.0); display: flex; flex-direction: row; padding: 5px 10px 5px 10px; border-radius: 999px">
+                  <p data-name="Disponibles" style="color: rgba(29, 100, 75, 1.0); font-size: 12px; font-weight: 600">Disponibles</p>
+                </div>
+                <p data-name="2" style="color: rgba(20, 55, 94, 1.0); font-size: 27px; font-weight: 800">2</p>
+                <p data-name="A punt per reservar" style="color: rgba(81, 102, 124, 1.0); font-size: 12px; font-weight: 500">A punt per reservar</p>
+              </div>
+              <div data-name="Ocupades" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 8px; padding: 18px 18px 18px 18px; border-radius: 18px">
+                <div data-name="Ocupades" style="background-color: rgba(231, 241, 254, 1.0); display: flex; flex-direction: row; padding: 5px 10px 5px 10px; border-radius: 999px">
+                  <p data-name="Ocupades" style="color: rgba(20, 55, 94, 1.0); font-size: 12px; font-weight: 600">Ocupades</p>
+                </div>
+                <p data-name="3" style="color: rgba(20, 55, 94, 1.0); font-size: 27px; font-weight: 800">3</p>
+                <p data-name="Amb una reserva activa" style="color: rgba(81, 102, 124, 1.0); font-size: 12px; font-weight: 500">Amb una reserva activa</p>
+              </div>
+              <div data-name="Tancades" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 8px; padding: 18px 18px 18px 18px; border-radius: 18px">
+                <div data-name="Tancades" style="background-color: rgba(238, 241, 245, 1.0); display: flex; flex-direction: row; padding: 5px 10px 5px 10px; border-radius: 999px">
+                  <p data-name="Tancades" style="color: rgba(81, 102, 124, 1.0); font-size: 12px; font-weight: 600">Tancades</p>
+                </div>
+                <p data-name="1" style="color: rgba(20, 55, 94, 1.0); font-size: 27px; font-weight: 800">1</p>
+                <p data-name="Fora de servei" style="color: rgba(81, 102, 124, 1.0); font-size: 12px; font-weight: 500">Fora de servei</p>
+              </div>
+              <div data-name="En manteniment" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 8px; padding: 18px 18px 18px 18px; border-radius: 18px">
+                <div data-name="En manteniment" style="background-color: rgba(255, 241, 210, 1.0); display: flex; flex-direction: row; padding: 5px 10px 5px 10px; border-radius: 999px">
+                  <p data-name="En manteniment" style="color: rgba(128, 86, 26, 1.0); font-size: 12px; font-weight: 600">En manteniment</p>
+                </div>
+                <p data-name="1" style="color: rgba(20, 55, 94, 1.0); font-size: 27px; font-weight: 800">1</p>
+                <p data-name="Bloquejada temporalment" style="color: rgba(81, 102, 124, 1.0); font-size: 12px; font-weight: 500">Bloquejada temporalment</p>
+              </div>
+            </div>
+            <div data-name="Inventari de pistes" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 11px; padding: 18px 18px 18px 18px; border-radius: 18px">
+              <div data-name="Cerca i filtres" style="display: flex; flex-direction: row; gap: 14px">
+                <div data-name="Pistes del centre" style="display: flex; flex-direction: column; gap: 3px">
+                  <p data-name="Pistes del centre" style="color: rgba(20, 55, 94, 1.0); font-size: 18px; font-weight: 700">Pistes del centre</p>
+                  <p data-name="7 pistes · 5 operatives" style="color: rgba(81, 102, 124, 1.0); font-size: 13px; font-weight: 400">7 pistes · 5 operatives</p>
+                </div>
+                <div data-name="Filtres de pistes" style="display: flex; flex-direction: row; gap: 7px">
+                  <div data-name="Tots els estats" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: row; gap: 7px; padding: 9px 14px 9px 14px; border-radius: 999px">
+                    <div data-name="down">
+                      <div data-name="Vector">
+                      </div>
+                    </div>
+                    <p data-name="Tots els estats" style="color: rgba(20, 55, 94, 1.0); font-size: 13px; font-weight: 600">Tots els estats</p>
+                  </div>
+                  <div data-name="Tots els tipus" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: row; gap: 7px; padding: 9px 14px 9px 14px; border-radius: 999px">
+                    <div data-name="down">
+                      <div data-name="Vector">
+                      </div>
+                    </div>
+                    <p data-name="Tots els tipus" style="color: rgba(20, 55, 94, 1.0); font-size: 13px; font-weight: 600">Tots els tipus</p>
+                  </div>
+                </div>
+              </div>
+              <div data-name="Columnes de pistes" style="background-color: rgba(238, 244, 251, 1.0); display: flex; flex-direction: row; gap: 14px; padding: 0px 12px 0px 12px; border-radius: 10px">
+                <p data-name="PISTA" style="color: rgba(81, 102, 124, 1.0); font-size: 11px; font-weight: 700">PISTA</p>
+                <p data-name="TIPUS I SUPERFÍCIE" style="color: rgba(81, 102, 124, 1.0); font-size: 11px; font-weight: 700">TIPUS I SUPERFÍCIE</p>
+                <p data-name="ESTAT" style="color: rgba(81, 102, 124, 1.0); font-size: 11px; font-weight: 700">ESTAT</p>
+                <p data-name="ACCIONS" style="color: rgba(81, 102, 124, 1.0); font-size: 11px; font-weight: 700">ACCIONS</p>
+              </div>
+              <div data-name="Pista Central" style="display: flex; flex-direction: row; gap: 14px; padding: 0px 12px 0px 12px">
+                <div data-name="Identitat de la pista" style="display: flex; flex-direction: row; gap: 11px">
+                  <div data-name="Icona de pista" style="background-color: rgba(231, 241, 254, 1.0); display: flex; flex-direction: row; padding: 9px 9px 9px 9px; border-radius: 10px">
+                    <div data-name="court">
+                      <div data-name="Vector">
+                      </div>
+                    </div>
+                  </div>
+                  <div data-name="Nom i característiques" style="display: flex; flex-direction: column; gap: 3px">
+                    <p data-name="Pista Central" style="color: rgba(20, 55, 94, 1.0); font-size: 14px; font-weight: 700">Pista Central</p>
+                    <p data-name="28 × 15 m · Vestuaris i dutxes" style="color: rgba(81, 102, 124, 1.0); font-size: 11px; font-weight: 500">28 × 15 m · Vestuaris i dutxes</p>
+                  </div>
+                </div>
+                <p data-name="Interior · Parquet" style="color: rgba(20, 55, 94, 1.0); font-size: 13px; font-weight: 500">Interior · Parquet</p>
+                <div data-name="Estat" style="display: flex; flex-direction: row">
+                  <div data-name="Ocupada" style="background-color: rgba(231, 241, 254, 1.0); display: flex; flex-direction: row; padding: 5px 10px 5px 10px; border-radius: 999px">
+                    <p data-name="Ocupada" style="color: rgba(20, 55, 94, 1.0); font-size: 12px; font-weight: 600">Ocupada</p>
+                  </div>
+                </div>
+                <div data-name="Accions de pista" style="display: flex; flex-direction: row; gap: 14px">
+                  <p data-name="Editar dades i fotos" style="color: rgba(42, 99, 161, 1.0); font-size: 12px; font-weight: 700">Editar dades i fotos</p>
+                  <p data-name="Desactivar" style="color: rgba(42, 99, 161, 1.0); font-size: 12px; font-weight: 700">Desactivar</p>
+                  <p data-name="Tancar per manteniment" style="color: rgba(128, 86, 26, 1.0); font-size: 12px; font-weight: 700">Tancar per manteniment</p>
+                </div>
+              </div>
+              <div data-name="Separador" style="background-color: rgba(220, 230, 240, 1.0); display: flex; flex-direction: row">
+              </div>
+              <div data-name="Pista Nord" style="display: flex; flex-direction: row; gap: 14px; padding: 0px 12px 0px 12px">
+                <div data-name="Identitat de la pista" style="display: flex; flex-direction: row; gap: 11px">
+                  <div data-name="Icona de pista" style="background-color: rgba(231, 241, 254, 1.0); display: flex; flex-direction: row; padding: 9px 9px 9px 9px; border-radius: 10px">
+                    <div data-name="court">
+                      <div data-name="Vector">
+                      </div>
+                    </div>
+                  </div>
+                  <div data-name="Nom i característiques" style="display: flex; flex-direction: column; gap: 3px">
+                    <p data-name="Pista Nord" style="color: rgba(20, 55, 94, 1.0); font-size: 14px; font-weight: 700">Pista Nord</p>
+                    <p data-name="28 × 15 m · Il·luminació LED" style="color: rgba(81, 102, 124, 1.0); font-size: 11px; font-weight: 500">28 × 15 m · Il·luminació LED</p>
+                  </div>
+                </div>
+                <p data-name="Interior · Parquet" style="color: rgba(20, 55, 94, 1.0); font-size: 13px; font-weight: 500">Interior · Parquet</p>
+                <div data-name="Estat" style="display: flex; flex-direction: row">
+                  <div data-name="Disponible" style="background-color: rgba(229, 244, 236, 1.0); display: flex; flex-direction: row; padding: 5px 10px 5px 10px; border-radius: 999px">
+                    <p data-name="Disponible" style="color: rgba(29, 100, 75, 1.0); font-size: 12px; font-weight: 600">Disponible</p>
+                  </div>
+                </div>
+                <div data-name="Accions de pista" style="display: flex; flex-direction: row; gap: 14px">
+                  <p data-name="Editar dades i fotos" style="color: rgba(42, 99, 161, 1.0); font-size: 12px; font-weight: 700">Editar dades i fotos</p>
+                  <p data-name="Desactivar" style="color: rgba(42, 99, 161, 1.0); font-size: 12px; font-weight: 700">Desactivar</p>
+                  <p data-name="Tancar per manteniment" style="color: rgba(128, 86, 26, 1.0); font-size: 12px; font-weight: 700">Tancar per manteniment</p>
+                </div>
+              </div>
+              <div data-name="Separador" style="background-color: rgba(220, 230, 240, 1.0); display: flex; flex-direction: row">
+              </div>
+              <div data-name="Pista Sud" style="display: flex; flex-direction: row; gap: 14px; padding: 0px 12px 0px 12px">
+                <div data-name="Identitat de la pista" style="display: flex; flex-direction: row; gap: 11px">
+                  <div data-name="Icona de pista" style="background-color: rgba(231, 241, 254, 1.0); display: flex; flex-direction: row; padding: 9px 9px 9px 9px; border-radius: 10px">
+                    <div data-name="court">
+                      <div data-name="Vector">
+                      </div>
+                    </div>
+                  </div>
+                  <div data-name="Nom i característiques" style="display: flex; flex-direction: column; gap: 3px">
+                    <p data-name="Pista Sud" style="color: rgba(20, 55, 94, 1.0); font-size: 14px; font-weight: 700">Pista Sud</p>
+                    <p data-name="28 × 15 m · Vestuaris" style="color: rgba(81, 102, 124, 1.0); font-size: 11px; font-weight: 500">28 × 15 m · Vestuaris</p>
+                  </div>
+                </div>
+                <p data-name="Interior · Sintètica" style="color: rgba(20, 55, 94, 1.0); font-size: 13px; font-weight: 500">Interior · Sintètica</p>
+                <div data-name="Estat" style="display: flex; flex-direction: row">
+                  <div data-name="Ocupada" style="background-color: rgba(231, 241, 254, 1.0); display: flex; flex-direction: row; padding: 5px 10px 5px 10px; border-radius: 999px">
+                    <p data-name="Ocupada" style="color: rgba(20, 55, 94, 1.0); font-size: 12px; font-weight: 600">Ocupada</p>
+                  </div>
+                </div>
+                <div data-name="Accions de pista" style="display: flex; flex-direction: row; gap: 14px">
+                  <p data-name="Editar dades i fotos" style="color: rgba(42, 99, 161, 1.0); font-size: 12px; font-weight: 700">Editar dades i fotos</p>
+                  <p data-name="Desactivar" style="color: rgba(42, 99, 161, 1.0); font-size: 12px; font-weight: 700">Desactivar</p>
+                  <p data-name="Tancar per manteniment" style="color: rgba(128, 86, 26, 1.0); font-size: 12px; font-weight: 700">Tancar per manteniment</p>
+                </div>
+              </div>
+              <div data-name="Separador" style="background-color: rgba(220, 230, 240, 1.0); display: flex; flex-direction: row">
+              </div>
+              <div data-name="Pista exterior" style="display: flex; flex-direction: row; gap: 14px; padding: 0px 12px 0px 12px">
+                <div data-name="Identitat de la pista" style="display: flex; flex-direction: row; gap: 11px">
+                  <div data-name="Icona de pista" style="background-color: rgba(231, 241, 254, 1.0); display: flex; flex-direction: row; padding: 9px 9px 9px 9px; border-radius: 10px">
+                    <div data-name="court">
+                      <div data-name="Vector">
+                      </div>
+                    </div>
+                  </div>
+                  <div data-name="Nom i característiques" style="display: flex; flex-direction: column; gap: 3px">
+                    <p data-name="Pista exterior" style="color: rgba(20, 55, 94, 1.0); font-size: 14px; font-weight: 700">Pista exterior</p>
+                    <p data-name="28 × 15 m · Il·luminació" style="color: rgba(81, 102, 124, 1.0); font-size: 11px; font-weight: 500">28 × 15 m · Il·luminació</p>
+                  </div>
+                </div>
+                <p data-name="Exterior · Formigó" style="color: rgba(20, 55, 94, 1.0); font-size: 13px; font-weight: 500">Exterior · Formigó</p>
+                <div data-name="Estat" style="display: flex; flex-direction: row">
+                  <div data-name="Ocupada" style="background-color: rgba(231, 241, 254, 1.0); display: flex; flex-direction: row; padding: 5px 10px 5px 10px; border-radius: 999px">
+                    <p data-name="Ocupada" style="color: rgba(20, 55, 94, 1.0); font-size: 12px; font-weight: 600">Ocupada</p>
+                  </div>
+                </div>
+                <div data-name="Accions de pista" style="display: flex; flex-direction: row; gap: 14px">
+                  <p data-name="Editar dades i fotos" style="color: rgba(42, 99, 161, 1.0); font-size: 12px; font-weight: 700">Editar dades i fotos</p>
+                  <p data-name="Desactivar" style="color: rgba(42, 99, 161, 1.0); font-size: 12px; font-weight: 700">Desactivar</p>
+                  <p data-name="Tancar per manteniment" style="color: rgba(128, 86, 26, 1.0); font-size: 12px; font-weight: 700">Tancar per manteniment</p>
+                </div>
+              </div>
+              <div data-name="Separador" style="background-color: rgba(220, 230, 240, 1.0); display: flex; flex-direction: row">
+              </div>
+              <div data-name="Pista 3×3" style="display: flex; flex-direction: row; gap: 14px; padding: 0px 12px 0px 12px">
+                <div data-name="Identitat de la pista" style="display: flex; flex-direction: row; gap: 11px">
+                  <div data-name="Icona de pista" style="background-color: rgba(231, 241, 254, 1.0); display: flex; flex-direction: row; padding: 9px 9px 9px 9px; border-radius: 10px">
+                    <div data-name="court">
+                      <div data-name="Vector">
+                      </div>
+                    </div>
+                  </div>
+                  <div data-name="Nom i característiques" style="display: flex; flex-direction: column; gap: 3px">
+                    <p data-name="Pista 3×3" style="color: rgba(20, 55, 94, 1.0); font-size: 14px; font-weight: 700">Pista 3×3</p>
+                    <p data-name="15 × 11 m · Il·luminació" style="color: rgba(81, 102, 124, 1.0); font-size: 11px; font-weight: 500">15 × 11 m · Il·luminació</p>
+                  </div>
+                </div>
+                <p data-name="Exterior · 3×3 · Sintètica" style="color: rgba(20, 55, 94, 1.0); font-size: 13px; font-weight: 500">Exterior · 3×3 · Sintètica</p>
+                <div data-name="Estat" style="display: flex; flex-direction: row">
+                  <div data-name="Disponible" style="background-color: rgba(229, 244, 236, 1.0); display: flex; flex-direction: row; padding: 5px 10px 5px 10px; border-radius: 999px">
+                    <p data-name="Disponible" style="color: rgba(29, 100, 75, 1.0); font-size: 12px; font-weight: 600">Disponible</p>
+                  </div>
+                </div>
+                <div data-name="Accions de pista" style="display: flex; flex-direction: row; gap: 14px">
+                  <p data-name="Editar dades i fotos" style="color: rgba(42, 99, 161, 1.0); font-size: 12px; font-weight: 700">Editar dades i fotos</p>
+                  <p data-name="Desactivar" style="color: rgba(42, 99, 161, 1.0); font-size: 12px; font-weight: 700">Desactivar</p>
+                  <p data-name="Tancar per manteniment" style="color: rgba(128, 86, 26, 1.0); font-size: 12px; font-weight: 700">Tancar per manteniment</p>
+                </div>
+              </div>
+              <div data-name="Separador" style="background-color: rgba(220, 230, 240, 1.0); display: flex; flex-direction: row">
+              </div>
+              <div data-name="Pista Annex" style="display: flex; flex-direction: row; gap: 14px; padding: 0px 12px 0px 12px">
+                <div data-name="Identitat de la pista" style="display: flex; flex-direction: row; gap: 11px">
+                  <div data-name="Icona de pista" style="background-color: rgba(231, 241, 254, 1.0); display: flex; flex-direction: row; padding: 9px 9px 9px 9px; border-radius: 10px">
+                    <div data-name="court">
+                      <div data-name="Vector">
+                      </div>
+                    </div>
+                  </div>
+                  <div data-name="Nom i característiques" style="display: flex; flex-direction: column; gap: 3px">
+                    <p data-name="Pista Annex" style="color: rgba(20, 55, 94, 1.0); font-size: 14px; font-weight: 700">Pista Annex</p>
+                    <p data-name="26 × 14 m · Vestuaris" style="color: rgba(81, 102, 124, 1.0); font-size: 11px; font-weight: 500">26 × 14 m · Vestuaris</p>
+                  </div>
+                </div>
+                <p data-name="Interior · Sintètica" style="color: rgba(20, 55, 94, 1.0); font-size: 13px; font-weight: 500">Interior · Sintètica</p>
+                <div data-name="Estat" style="display: flex; flex-direction: row">
+                  <div data-name="Tancada" style="background-color: rgba(238, 241, 245, 1.0); display: flex; flex-direction: row; padding: 5px 10px 5px 10px; border-radius: 999px">
+                    <p data-name="Tancada" style="color: rgba(81, 102, 124, 1.0); font-size: 12px; font-weight: 600">Tancada</p>
+                  </div>
+                </div>
+                <div data-name="Accions de pista" style="display: flex; flex-direction: row; gap: 14px">
+                  <p data-name="Editar dades i fotos" style="color: rgba(42, 99, 161, 1.0); font-size: 12px; font-weight: 700">Editar dades i fotos</p>
+                  <p data-name="Activar" style="color: rgba(42, 99, 161, 1.0); font-size: 12px; font-weight: 700">Activar</p>
+                  <p data-name="Tancar per manteniment" style="color: rgba(128, 86, 26, 1.0); font-size: 12px; font-weight: 700">Tancar per manteniment</p>
+                </div>
+              </div>
+              <div data-name="Separador" style="background-color: rgba(220, 230, 240, 1.0); display: flex; flex-direction: row">
+              </div>
+              <div data-name="Pista Est" style="display: flex; flex-direction: row; gap: 14px; padding: 0px 12px 0px 12px">
+                <div data-name="Identitat de la pista" style="display: flex; flex-direction: row; gap: 11px">
+                  <div data-name="Icona de pista" style="background-color: rgba(231, 241, 254, 1.0); display: flex; flex-direction: row; padding: 9px 9px 9px 9px; border-radius: 10px">
+                    <div data-name="court">
+                      <div data-name="Vector">
+                      </div>
+                    </div>
+                  </div>
+                  <div data-name="Nom i característiques" style="display: flex; flex-direction: column; gap: 3px">
+                    <p data-name="Pista Est" style="color: rgba(20, 55, 94, 1.0); font-size: 14px; font-weight: 700">Pista Est</p>
+                    <p data-name="28 × 15 m · Dutxes" style="color: rgba(81, 102, 124, 1.0); font-size: 11px; font-weight: 500">28 × 15 m · Dutxes</p>
+                  </div>
+                </div>
+                <p data-name="Interior · Parquet" style="color: rgba(20, 55, 94, 1.0); font-size: 13px; font-weight: 500">Interior · Parquet</p>
+                <div data-name="Estat" style="display: flex; flex-direction: row">
+                  <div data-name="Manteniment" style="background-color: rgba(255, 241, 210, 1.0); display: flex; flex-direction: row; padding: 5px 10px 5px 10px; border-radius: 999px">
+                    <p data-name="Manteniment" style="color: rgba(128, 86, 26, 1.0); font-size: 12px; font-weight: 600">Manteniment</p>
+                  </div>
+                </div>
+                <div data-name="Accions de pista" style="display: flex; flex-direction: row; gap: 14px">
+                  <p data-name="Editar dades i fotos" style="color: rgba(42, 99, 161, 1.0); font-size: 12px; font-weight: 700">Editar dades i fotos</p>
+                  <p data-name="Activar" style="color: rgba(42, 99, 161, 1.0); font-size: 12px; font-weight: 700">Activar</p>
+                  <p data-name="Veure manteniment" style="color: rgba(42, 99, 161, 1.0); font-size: 12px; font-weight: 700">Veure manteniment</p>
+                </div>
+              </div>
+              <div data-name="Separador" style="background-color: rgba(220, 230, 240, 1.0); display: flex; flex-direction: row">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+</body>
+</html>

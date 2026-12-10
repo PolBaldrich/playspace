@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reserves — PlaySpace</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: #f0f2f5; }
+  </style>
+</head>
+<body>
+    <div data-name="Reserves — PlaySpace" style="width: 390px; min-height: 844px; margin: 0 auto; position: relative; overflow-x: hidden; background-color: rgba(244, 245, 240, 1.0); display: flex; flex-direction: column; border-radius: 32px">
+      <div data-name="Status bar" style="display: flex; flex-direction: row; padding: 0px 22px 0px 22px">
+        <p data-name="Time" style="color: rgba(25, 66, 113, 1.0); font-size: 14px; font-weight: 600">9:41</p>
+        <div data-name="Device status" style="display: flex; flex-direction: row; gap: 5px">
+          <div data-name="ios-signal">
+            <div data-name="Vector" style="background-color: rgba(25, 66, 113, 1.0)">
+            </div>
+          </div>
+          <div data-name="ios-wifi-signal">
+            <div data-name="Vector" style="background-color: rgba(25, 66, 113, 1.0)">
+            </div>
+          </div>
+          <div data-name="ios-battery-full">
+            <div data-name="Vector" style="background-color: rgba(25, 66, 113, 1.0)">
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-name="Results content" style="display: flex; flex-direction: column; gap: 12px; padding: 8px 20px 12px 20px">
+        <div data-name="Page header" style="display: flex; flex-direction: row; gap: 12px">
+          <div data-name="Back" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: row; border-radius: 999px">
+            <div data-name="Icon" style="display: flex; flex-direction: row">
+              <div data-name="arrow-left">
+                <div data-name="Vector">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div data-name="Header copy" style="display: flex; flex-direction: column; gap: 2px">
+            <p data-name="Title" style="color: rgba(25, 66, 113, 1.0); font-size: 20px; font-weight: 700">Reserves</p>
+          </div>
+        </div>
+        <div data-name="Calendari mensual" style="display: flex; flex-direction: column; gap: 17px">
+          <div data-name="Selector de mes" style="display: flex; flex-direction: row">
+            <p data-name="Mes" style="color: rgba(25, 66, 113, 1.0); font-size: 20px; font-weight: 400">Octubre 2026</p>
+            <div data-name="Controls del calendari" style="display: flex; flex-direction: row; gap: 8px">
+              <div data-name="Canviar mes" style="display: flex; flex-direction: row; border-radius: 12px">
+                <div data-name="chevron-left">
+                  <div data-name="Vector">
+                  </div>
+                </div>
+              </div>
+              <div data-name="Canviar mes" style="display: flex; flex-direction: row; border-radius: 12px">
+                <div data-name="chevron-right">
+                  <div data-name="Vector">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div data-name="Graella" style="display: flex; flex-direction: column; gap: 4px">
+            <div data-name="Dies de la setmana" style="display: flex; flex-direction: row">
+              <p data-name="Dia de la setmana" style="color: rgba(118, 129, 124, 1.0); font-size: 12px; font-weight: 500">Dl</p>
+              <p data-name="Dia de la setmana" style="color: rgba(118, 129, 124, 1.0); font-size: 12px; font-weight: 500">Dt</p>
+              <p data-name="Dia de la setmana" style="color: rgba(118, 129, 124, 1.0); font-size: 12px; font-weight: 500">Dc</p>
+              <p data-name="Dia de la setmana" style="color: rgba(118, 129, 124, 1.0); font-size: 12px; font-weight: 500">Dj</p>
+              <p data-name="Dia de la setmana" style="color: rgba(118, 129, 124, 1.0); font-size: 12px; font-weight: 500">Dv</p>
+              <p data-name="Dia de la setmana" style="color: rgba(118, 129, 124, 1.0); font-size: 12px; font-weight: 500">Ds</p>
+              <p data-name="Dia de la setmana" style="color: rgba(118, 129, 124, 1.0); font-size: 12px; font-weight: 500">Dg</p>
+            </div>
+            <div data-name="Setmana" style="display: flex; flex-direction: row">
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(170, 178, 173, 1.0); font-size: 15px; font-weight: 500">28</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(255, 255, 255, 0.0)">
+                  </div>
+                </div>
+              </div>
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(170, 178, 173, 1.0); font-size: 15px; font-weight: 500">29</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(255, 255, 255, 0.0)">
+                  </div>
+                </div>
+              </div>
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(170, 178, 173, 1.0); font-size: 15px; font-weight: 500">30</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(255, 255, 255, 0.0)">
+                  </div>
+                </div>
+              </div>
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(25, 66, 113, 1.0); font-size: 15px; font-weight: 500">1</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(255, 255, 255, 0.0)">
+                  </div>
+                </div>
+              </div>
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(25, 66, 113, 1.0); font-size: 15px; font-weight: 500">2</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(126, 230, 186, 1.0)">
+                  </div>
+                </div>
+              </div>
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(25, 66, 113, 1.0); font-size: 15px; font-weight: 500">3</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(255, 255, 255, 0.0)">
+                  </div>
+                </div>
+              </div>
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(25, 66, 113, 1.0); font-size: 15px; font-weight: 500">4</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(255, 255, 255, 0.0)">
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div data-name="Setmana" style="display: flex; flex-direction: row">
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(25, 66, 113, 1.0); font-size: 15px; font-weight: 500">5</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(255, 255, 255, 0.0)">
+                  </div>
+                </div>
+              </div>
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(25, 66, 113, 1.0); font-size: 15px; font-weight: 500">6</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(255, 255, 255, 0.0)">
+                  </div>
+                </div>
+              </div>
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(25, 66, 113, 1.0); font-size: 15px; font-weight: 500">7</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(255, 255, 255, 0.0)">
+                  </div>
+                </div>
+              </div>
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(25, 66, 113, 1.0); font-size: 15px; font-weight: 500">8</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(255, 255, 255, 0.0)">
+                  </div>
+                </div>
+              </div>
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(25, 66, 113, 1.0); font-size: 15px; font-weight: 500">9</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(255, 255, 255, 0.0)">
+                  </div>
+                </div>
+              </div>
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(25, 66, 113, 1.0); font-size: 15px; font-weight: 500">10</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(255, 255, 255, 0.0)">
+                  </div>
+                </div>
+              </div>
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(25, 66, 113, 1.0); font-size: 15px; font-weight: 500">11</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(126, 230, 186, 1.0)">
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div data-name="Setmana" style="display: flex; flex-direction: row">
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(25, 66, 113, 1.0); font-size: 15px; font-weight: 500">12</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(255, 255, 255, 0.0)">
+                  </div>
+                </div>
+              </div>
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(25, 66, 113, 1.0); font-size: 15px; font-weight: 500">13</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(255, 255, 255, 0.0)">
+                  </div>
+                </div>
+              </div>
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(25, 66, 113, 1.0); font-size: 15px; font-weight: 500">14</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(255, 255, 255, 0.0)">
+                  </div>
+                </div>
+              </div>
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(25, 66, 113, 1.0); font-size: 15px; font-weight: 500">15</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(255, 255, 255, 0.0)">
+                  </div>
+                </div>
+              </div>
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(25, 66, 113, 1.0); font-size: 15px; font-weight: 500">16</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(255, 255, 255, 0.0)">
+                  </div>
+                </div>
+              </div>
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(25, 66, 113, 1.0); font-size: 15px; font-weight: 500">17</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(255, 255, 255, 0.0)">
+                  </div>
+                </div>
+              </div>
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(25, 66, 113, 1.0); font-size: 15px; font-weight: 500">18</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(255, 255, 255, 0.0)">
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div data-name="Setmana" style="display: flex; flex-direction: row">
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(25, 66, 113, 1.0); font-size: 15px; font-weight: 500">19</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(255, 255, 255, 0.0)">
+                  </div>
+                </div>
+              </div>
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(25, 66, 113, 1.0); font-size: 15px; font-weight: 500">20</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(255, 255, 255, 0.0)">
+                  </div>
+                </div>
+              </div>
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(25, 66, 113, 1.0); font-size: 15px; font-weight: 500">21</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(255, 255, 255, 0.0)">
+                  </div>
+                </div>
+              </div>
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(25, 66, 113, 1.0); font-size: 15px; font-weight: 500">22</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(255, 255, 255, 0.0)">
+                  </div>
+                </div>
+              </div>
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(25, 66, 113, 1.0); font-size: 15px; font-weight: 500">23</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(255, 255, 255, 0.0)">
+                  </div>
+                </div>
+              </div>
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(25, 66, 113, 1.0); font-size: 15px; font-weight: 500">24</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(255, 255, 255, 0.0)">
+                  </div>
+                </div>
+              </div>
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(25, 66, 113, 1.0); font-size: 15px; font-weight: 500">25</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(255, 255, 255, 0.0)">
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div data-name="Setmana" style="display: flex; flex-direction: row">
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(25, 66, 113, 1.0); font-size: 15px; font-weight: 500">26</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(255, 255, 255, 0.0)">
+                  </div>
+                </div>
+              </div>
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(25, 66, 113, 1.0); font-size: 15px; font-weight: 500">27</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(126, 230, 186, 1.0)">
+                  </div>
+                </div>
+              </div>
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(25, 66, 113, 1.0); font-size: 15px; font-weight: 500">28</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(255, 255, 255, 0.0)">
+                  </div>
+                </div>
+              </div>
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(25, 66, 113, 1.0); font-size: 15px; font-weight: 500">29</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(255, 255, 255, 0.0)">
+                  </div>
+                </div>
+              </div>
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(25, 66, 113, 1.0); font-size: 15px; font-weight: 500">30</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(255, 255, 255, 0.0)">
+                  </div>
+                </div>
+              </div>
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(25, 66, 113, 1.0); font-size: 15px; font-weight: 500">31</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(255, 255, 255, 0.0)">
+                  </div>
+                </div>
+              </div>
+              <div data-name="Dia" style="display: flex; flex-direction: column">
+                <div data-name="Data" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: column; gap: 4px; border-radius: 12px">
+                  <p data-name="Número" style="color: rgba(170, 178, 173, 1.0); font-size: 15px; font-weight: 500">1</p>
+                  <div data-name="Indicador de reserva" style="background-color: rgba(255, 255, 255, 0.0)">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div data-name="Llegenda" style="display: flex; flex-direction: row; gap: 7px; padding: 0px 0px 0px 5px">
+            <div data-name="Marca de reserva" style="background-color: rgba(126, 230, 186, 1.0)">
+            </div>
+            <p data-name="Significat de l’indicador" style="color: rgba(118, 129, 124, 1.0); font-size: 12px; font-weight: 400">Dia amb reserva</p>
+          </div>
+        </div>
+        <div data-name="Upcoming reservation" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: row; gap: 12px; padding: 10px 10px 10px 10px; border-radius: 12px">
+          <div data-name="Date badge" style="background-color: rgba(233, 236, 229, 1.0); display: flex; flex-direction: column; border-radius: 8px">
+            <p data-name="Day" style="color: rgba(25, 66, 113, 1.0); font-size: 20px; font-weight: 800">02</p>
+            <p data-name="Month" style="color: rgba(25, 66, 113, 1.0); font-size: 10px; font-weight: 700">OCT</p>
+          </div>
+          <div data-name="Reservation copy" style="display: flex; flex-direction: column">
+            <div data-name="Reservation heading" style="display: flex; flex-direction: row">
+              <p data-name="Name" style="color: rgba(25, 66, 113, 1.0); font-size: 14px; font-weight: 700">Districte 21</p>
+            </div>
+            <p data-name="Metadata" style="color: rgba(111, 121, 117, 1.0); font-size: 10px; font-weight: 400">Barcelona · Pista completa</p>
+            <div data-name="Time row" style="display: flex; flex-direction: row; gap: 5px">
+              <div data-name="Icon" style="display: flex; flex-direction: row">
+                <div data-name="clock-3">
+                  <div data-name="Vector">
+                  </div>
+                </div>
+              </div>
+              <p data-name="Time" style="color: rgba(25, 66, 113, 1.0); font-size: 12px; font-weight: 600">19:00–20:00</p>
+            </div>
+          </div>
+          <div data-name="Icon" style="display: flex; flex-direction: row">
+            <div data-name="chevron-right">
+              <div data-name="Vector">
+              </div>
+            </div>
+          </div>
+        </div>
+        <div data-name="Upcoming reservation" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: row; gap: 12px; padding: 10px 10px 10px 10px; border-radius: 12px">
+          <div data-name="Date badge" style="background-color: rgba(233, 236, 229, 1.0); display: flex; flex-direction: column; border-radius: 8px">
+            <p data-name="Day" style="color: rgba(25, 66, 113, 1.0); font-size: 20px; font-weight: 800">11</p>
+            <p data-name="Month" style="color: rgba(25, 66, 113, 1.0); font-size: 10px; font-weight: 700">OCT</p>
+          </div>
+          <div data-name="Reservation copy" style="display: flex; flex-direction: column">
+            <div data-name="Reservation heading" style="display: flex; flex-direction: row">
+              <p data-name="Name" style="color: rgba(25, 66, 113, 1.0); font-size: 14px; font-weight: 700">Nau 8 Basket</p>
+            </div>
+            <p data-name="Metadata" style="color: rgba(111, 121, 117, 1.0); font-size: 10px; font-weight: 400">Barcelona · Mitja pista</p>
+            <div data-name="Time row" style="display: flex; flex-direction: row; gap: 5px">
+              <div data-name="Icon" style="display: flex; flex-direction: row">
+                <div data-name="clock-3">
+                  <div data-name="Vector">
+                  </div>
+                </div>
+              </div>
+              <p data-name="Time" style="color: rgba(25, 66, 113, 1.0); font-size: 12px; font-weight: 600">11:30–12:30</p>
+            </div>
+          </div>
+          <div data-name="Icon" style="display: flex; flex-direction: row">
+            <div data-name="chevron-right">
+              <div data-name="Vector">
+              </div>
+            </div>
+          </div>
+        </div>
+        <div data-name="Upcoming reservation" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: row; gap: 12px; padding: 10px 10px 10px 10px; border-radius: 12px">
+          <div data-name="Date badge" style="background-color: rgba(233, 236, 229, 1.0); display: flex; flex-direction: column; border-radius: 8px">
+            <p data-name="Day" style="color: rgba(25, 66, 113, 1.0); font-size: 20px; font-weight: 800">27</p>
+            <p data-name="Month" style="color: rgba(25, 66, 113, 1.0); font-size: 10px; font-weight: 700">OCT</p>
+          </div>
+          <div data-name="Reservation copy" style="display: flex; flex-direction: column">
+            <div data-name="Reservation heading" style="display: flex; flex-direction: row">
+              <p data-name="Name" style="color: rgba(25, 66, 113, 1.0); font-size: 14px; font-weight: 700">Parc Centre 3x3</p>
+            </div>
+            <p data-name="Metadata" style="color: rgba(111, 121, 117, 1.0); font-size: 10px; font-weight: 400">Barcelona · Pista completa</p>
+            <div data-name="Time row" style="display: flex; flex-direction: row; gap: 5px">
+              <div data-name="Icon" style="display: flex; flex-direction: row">
+                <div data-name="clock-3">
+                  <div data-name="Vector">
+                  </div>
+                </div>
+              </div>
+              <p data-name="Time" style="color: rgba(25, 66, 113, 1.0); font-size: 12px; font-weight: 600">20:00–21:00</p>
+            </div>
+          </div>
+          <div data-name="Icon" style="display: flex; flex-direction: row">
+            <div data-name="chevron-right">
+              <div data-name="Vector">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-name="Bottom navigation" style="background-color: rgba(255, 255, 255, 1.0); display: flex; flex-direction: row; padding: 8px 18px 8px 18px">
+        <div data-name="Navigation item" style="display: flex; flex-direction: column; gap: 4px">
+          <div data-name="Indicator" style="background-color: rgba(255, 255, 255, 0.0); display: flex; flex-direction: row; border-radius: 999px">
+            <div data-name="Icon" style="display: flex; flex-direction: row">
+              <div data-name="compass">
+                <div data-name="Vector">
+                </div>
+              </div>
+            </div>
+          </div>
+          <p data-name="Label" style="color: rgba(111, 121, 117, 1.0); font-size: 10px; font-weight: 500">Explorar</p>
+        </div>
+        <div data-name="Navigation item" style="display: flex; flex-direction: column; gap: 4px">
+          <div data-name="Indicator" style="background-color: rgba(126, 230, 186, 1.0); display: flex; flex-direction: row; border-radius: 999px">
+            <div data-name="Icon" style="display: flex; flex-direction: row">
+              <div data-name="calendar-days">
+                <div data-name="Vector">
+                </div>
+              </div>
+            </div>
+          </div>
+          <p data-name="Label" style="color: rgba(25, 66, 113, 1.0); font-size: 10px; font-weight: 700">Reserves</p>
+        </div>
+        <div data-name="Navigation item" style="display: flex; flex-direction: column; gap: 4px">
+          <div data-name="Indicator" style="background-color: rgba(255, 255, 255, 0.0); display: flex; flex-direction: row; border-radius: 999px">
+            <div data-name="Icon" style="display: flex; flex-direction: row">
+              <div data-name="heart">
+                <div data-name="Vector">
+                </div>
+              </div>
+            </div>
+          </div>
+          <p data-name="Label" style="color: rgba(111, 121, 117, 1.0); font-size: 10px; font-weight: 500">Favorits</p>
+        </div>
+        <div data-name="Navigation item" style="display: flex; flex-direction: column; gap: 4px">
+          <div data-name="Indicator" style="background-color: rgba(255, 255, 255, 0.0); display: flex; flex-direction: row; border-radius: 999px">
+            <div data-name="Icon" style="display: flex; flex-direction: row">
+              <div data-name="user-round">
+                <div data-name="Vector">
+                </div>
+              </div>
+            </div>
+          </div>
+          <p data-name="Label" style="color: rgba(111, 121, 117, 1.0); font-size: 10px; font-weight: 500">Perfil</p>
+        </div>
+      </div>
+    </div>
+</body>
+</html>
